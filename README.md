@@ -1,5 +1,5 @@
 # Display Module
-
+Made By Diaa Ahmed Masoud
 Handles all display-related functionality for the SSD1306 128x64 OLED.
 
 ## Structure
